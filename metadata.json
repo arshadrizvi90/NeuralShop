@@ -1,0 +1,5 @@
+{
+  "name": "NeuralShop Agent",
+  "description": "A universal e-commerce recommendation agent that uses GenAI to interpret intent, structured search to query databases, and neural scoring to rank top products.",
+  "requestFramePermissions": []
+}
